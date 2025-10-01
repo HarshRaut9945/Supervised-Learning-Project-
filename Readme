@@ -1,0 +1,64 @@
+Car Price Prediction using Machine Learning
+Project Overview
+
+This project aims to predict the selling price of cars based on various features such as car name, fuel type, seller type, transmission, mileage, engine, and ownership details. Machine Learning models are applied to create a predictive model that can estimate the price of a car with reasonable accuracy.
+
+Dataset
+
+Source: Collected from [Kaggle / other source if applicable]
+
+Features include:
+
+name – Name/Model of the car
+
+year – Year of manufacture
+
+km_driven – Distance covered by the car
+
+fuel – Type of fuel (Petrol, Diesel, CNG, etc.)
+
+seller_type – Individual or Dealer
+
+transmission – Manual or Automatic
+
+owner – Number of previous owners
+
+mileage, engine, power, seats – Car specifications
+
+Target variable: selling_price
+
+Data Preprocessing
+
+Handled missing values and outliers.
+
+Converted categorical features (name, fuel, seller_type, transmission, owner) into numeric form using LabelEncoder / OneHotEncoder.
+
+Split the dataset into training and testing sets.
+
+Scaled numeric features where necessary.
+
+Machine Learning Models Applied
+
+Linear Regression – Simple regression model to predict car prices.
+
+Training R² Score: ~46%
+
+Testing R² Score: ~39%
+
+Decision Tree Regressor – Captures non-linear patterns in the data.
+
+Mean Absolute Error (MAE): ~₹1.21 lakh
+
+Mean Squared Error (MSE): ~₹1.31 × 10¹¹
+
+Future Work / Optional: Random Forest, Gradient Boosting, or XGBoost for better accuracy.
+
+Evaluation Metrics
+
+R² Score: Measures variance explained by the model
+
+Mean Absolute Error (MAE): Average absolute error in predicted prices
+
+Mean Squared Error (MSE): Penalizes large errors more heavily
+
+Root Mean Squared Error (RMSE): Square root of MSE for interpretable units
